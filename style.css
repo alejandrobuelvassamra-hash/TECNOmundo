@@ -1,0 +1,316 @@
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f5efe3;
+  color: #222;
+}
+* {
+  box-sizing: border-box;
+}
+a {
+  color: #b30000;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* la fecha de arriba */
+#arriba {
+  border-bottom: 1px solid #d8cbb3;
+  background: #ece3d0;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #666;
+  padding: 5px 40px;
+}
+#arriba p {
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  padding: 25px 10px 15px;
+  border-bottom: 4px double #222;
+  background: #faf6ee;
+}
+header h1 {
+  font-size: 56px;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+header p {
+  margin: 5px 0 0;
+  font-style: italic;
+  color: #555;
+}
+
+/* menu */
+nav {
+  text-align: center;
+  background: #222;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+nav a {
+  color: #eee;
+  margin: 0 12px;
+  font-size: 14px;
+}
+nav a:hover, nav a.actual {
+  color: #ff5c5c;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;          /* si no caben, bajan al siguiente renglón */
+  justify-content: center;
+  gap: 8px 20px;            /* espacio vertical y horizontal */
+}
+nav a {
+  margin: 0;                /* ya no hace falta, el gap hace ese trabajo */
+}
+/* ultima hora */
+.urgente {
+  display: flex;
+  background: #fdf0d5;
+  border-bottom: 1px solid #d8cbb3;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+.urgente b {
+  background: #b30000;
+  color: white;
+  padding: 8px 14px;
+  white-space: nowrap;
+}
+.texto-mov {
+  padding: 8px 12px;
+}
+
+#contenido {
+  width: 90%;
+  max-width: 1100px;
+  margin: 25px auto;
+  display: flex;
+  gap: 35px;
+}
+#noticias {
+  width: 70%;
+}
+#lateral {
+  width: 30%;
+}
+
+.seccion {
+  color: #b30000;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin: 0;
+}
+.autor {
+  font-size: 13px;
+  color: #777;
+  font-style: italic;
+}
+
+/* la noticia grande */
+.principal {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 20px;
+}
+.principal h2 {
+  font-size: 34px;
+  margin: 8px 0;
+  line-height: 1.2;
+}
+.principal p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.subtitulo {
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  font-size: 15px;
+  border-top: 3px solid #222;
+  padding-top: 8px;
+  margin-top: 25px;
+}
+
+.fila {
+  display: flex;
+  gap: 25px;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+.noticia {
+  flex: 1;
+  padding: 5px;
+}
+.noticia:hover {
+  background: #e8f0e3;
+}
+.noticia h2 {
+  font-size: 21px;
+  margin: 6px 0;
+}
+.noticia p {
+  line-height: 1.5;
+}
+
+/* lado derecho */
+.bloque {
+  border-top: 3px solid #222;
+  margin-bottom: 25px;
+  padding: 0 12px 10px;
+}
+
+/* colores pastel para cada cajita */
+.bloque:nth-child(1) {
+  background: #f9e1e0;
+}
+.bloque:nth-child(2) {
+  background: #e3eef6;
+}
+.bloque:nth-child(4) {
+  background: #e8f0e3;
+}
+
+.bloque h3 {
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  font-size: 14px;
+  margin: 8px 0;
+}
+.bloque ol {
+  padding-left: 20px;
+}
+.bloque li {
+  margin-bottom: 10px;
+}
+.bloque li a {
+  color: #222;
+}
+
+.temas a {
+  display: inline-block;
+  border: 1px solid #b30000;
+  padding: 3px 8px;
+  margin: 0 4px 6px 0;
+  font-size: 13px;
+  font-family: Arial, sans-serif;
+}
+.temas a:hover {
+  background: #b30000;
+  color: #fff;
+  text-decoration: none;
+}
+
+.boletin {
+  background: #f3e6c8;
+  padding: 0 12px 12px;
+}
+.boletin input[type="email"] {
+  width: 95%;
+  padding: 7px;
+  border: 1px solid #aaa;
+  margin-bottom: 8px;
+}
+.boletin input[type="submit"] {
+  background: #222;
+  color: white;
+  border: 0;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+.boletin input[type="submit"]:hover {
+  background: #b30000;
+}
+
+footer {
+  background: #222;
+  color: #ccc;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  padding: 15px;
+  margin-top: 30px;
+}
+footer a {
+  color: #ccc;
+}
+
+/* celular */
+@media (max-width: 750px) {
+  #contenido, .fila {
+    flex-direction: column;
+  }
+  #noticias, #lateral {
+    width: 100%;
+  }
+  header h1 {
+    font-size: 38px;
+  }
+}
+
+/* ===== páginas de noticia ===== */
+.logo {
+  color: #222;                /* que el título no se vuelva rojo por ser enlace */
+}
+.logo:hover {
+  text-decoration: none;
+}
+
+.articulo {
+  max-width: 750px;           /* columna angosta = más fácil de leer */
+  margin: 25px auto;
+  padding: 0 20px;
+}
+.migas {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #777;
+}
+.articulo h2 {
+  font-size: 40px;
+  line-height: 1.15;
+  margin: 10px 0;
+}
+.entradilla {
+  font-size: 20px;
+  font-style: italic;
+  color: #444;
+}
+.cuerpo p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+.cuerpo h3 {
+  font-size: 22px;
+  margin-top: 30px;
+}
+.relacionadas {
+  border-top: 3px solid #222;
+  margin-top: 40px;
+  padding-top: 5px;
+}
+.relacionadas h3 {
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+.volver {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}/* solo para la página de videojuegos */
+.gamer {
+  background: #1a1a2e;
+  color: #eee;
+}
+.gamer .seccion {
+  color: #00e0ff;
+}
